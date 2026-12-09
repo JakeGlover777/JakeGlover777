@@ -4,15 +4,17 @@
 
 MSc Computer Science graduate with Distinction and a BSc in Physics, focused on software engineering, backend development, AI and simulation.
 
-I'm currently building projects that combine software engineering with algorithmic problem-solving, including a Java traffic simulation platform and a heuristic-based Backgammon AI.
+I'm currently building projects that combine software engineering with algorithmic problem-solving, including a Java traffic simulation engine and a heuristic-based Backgammon AI.
 
 ## 🚀 Featured Projects
 
-### 🚦 Traffic Simulation Platform
+### 🚦 Traffic Simulation Engine
 
-Java-based traffic simulation platform featuring real-time JavaFX visualisation, vehicle behaviour modelling, traffic analytics, a Spring Boot REST API, PostgreSQL persistence, Docker containerisation and automated testing with GitHub Actions CI.
+Java-based traffic simulation engine featuring real-time JavaFX visualisation, vehicle behaviour modelling, traffic analytics, a Spring Boot REST API, PostgreSQL persistence, Docker containerisation and AWS cloud deployment.
 
-**Tech:** Java • Spring Boot • JavaFX • REST APIs • PostgreSQL • SQL • Docker • Maven • JUnit • GitHub Actions
+The backend is deployed using Amazon ECS / AWS Fargate, with container images stored in Amazon ECR and simulation data persisted in Amazon RDS PostgreSQL. GitHub Actions provides automated testing and deployment through a CI/CD pipeline.
+
+**Tech:** Java • Spring Boot • JavaFX • REST APIs • PostgreSQL • SQL • Docker • AWS • ECS/Fargate • ECR • RDS • GitHub Actions • CI/CD • Maven • JUnit
 
 [View Repository](https://github.com/JakeGlover777/Traffic-Simulation-Engine)
 
@@ -31,12 +33,13 @@ Implemented Random, Heuristic and Expectimax agents to compare decision quality,
 **Languages:** Java • C++ • Python • JavaScript • SQL  
 **Frameworks & Libraries:** Spring Boot • JavaFX • JUnit  
 **Backend & Data:** REST APIs • PostgreSQL • JPA / Hibernate  
-**DevOps & Tools:** Git • GitHub • Docker • Docker Compose • Maven • GitHub Actions • Linux  
-**Core Skills:** Object-Oriented Programming • Data Structures • Algorithms • Backend Development • Debugging • Automated Testing • CI
+**Cloud & DevOps:** AWS • Amazon ECS / Fargate • Amazon ECR • Amazon RDS • Docker • Docker Compose • GitHub Actions • CI/CD  
+**Tools:** Git • GitHub • Maven • Linux  
+**Core Skills:** Object-Oriented Programming • Data Structures • Algorithms • Backend Development • Debugging • Automated Testing
 
 ## 📚 Currently Learning
 
-**Cloud & DevOps:** AWS • Kubernetes • CI/CD  
+**Cloud & DevOps:** Kubernetes  
 **Software Engineering:** Agile • Scrum  
 **Development:** Advanced Java • Backend Development • C++
 

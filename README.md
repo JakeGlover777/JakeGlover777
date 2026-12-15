@@ -46,4 +46,4 @@ Implemented Random, Heuristic and Expectimax agents to compare decision quality,
 ## 📫 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/jake-glover777/)
-- [Portfolio]([https://jakeglover.dev](https://jakeglover777.github.io/portfolio-website/))
+- [Portfolio](https://jakeglover777.github.io/portfolio-website/)
